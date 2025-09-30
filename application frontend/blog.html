@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - WebDev Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>WebDev Academy</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="courses.html" class="nav-link">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href="resources.html" class="nav-link">Resources</a>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link active">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Web Development Blog</h1>
+            <p>Insights, tutorials, and industry news for web developers</p>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="featured-article">
+        <div class="container">
+            <div class="featured-content">
+                <div class="featured-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="article-badge">Featured</div>
+                </div>
+                <div class="featured-text">
+                    <div class="article-meta">
+                        <span class="article-date">December 15, 2024</span>
+                        <span class="article-category">Tutorial</span>
+                    </div>
+                    <h2>The Complete Guide to Modern CSS Grid Layout</h2>
+                    <p>Learn how to create complex, responsive layouts using CSS Grid. This comprehensive guide covers everything from basic grid concepts to advanced techniques for building modern web interfaces.</p>
+                    <div class="article-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <span class="author-name">Sarah Johnson</span>
+                            <span class="author-title">Lead Instructor</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-primary">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Categories -->
+    <section class="blog-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">All Posts</button>
+                <button class="tab-btn" data-category="tutorial">Tutorials</button>
+                <button class="tab-btn" data-category="news">Industry News</button>
+                <button class="tab-btn" data-category="tips">Tips & Tricks</button>
+                <button class="tab-btn" data-category="career">Career</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="blog-posts">
+        <div class="container">
+            <div class="posts-grid">
+                <!-- Tutorial Posts -->
+                <article class="blog-card" data-category="tutorial">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="article-badge">Tutorial</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="article-meta">
+                            <span class="article-date">December 12, 2024</span>
+                            <span class="read-time">5 min read</span>
+                        </div>
+                        <h3>Building Your First React Component</h3>
+                        <p>Step-by-step guide to creating reusable React components with props and state management.</p>
+                        <div class="article-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span class="author-name">Mike Chen</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="tutorial">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <div class="article-badge">Tutorial</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="article-meta">
+                            <span class="article-date">December 10, 2024</span>
+                            <span class="read-time">8 min read</span>
+                        </div>
+                        <h3>JavaScript ES6+ Features Every Developer Should Know</h3>
+                        <p>Explore modern JavaScript features including arrow functions, destructuring, and async/await.</p>
+                        <div class="article-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span class="author-name">Emily Rodriguez</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Industry News -->
+                <article class="blog-card" data-category="news">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-newspaper"></i>
+                        </div>
+                        <div class="article-badge">News</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="article-meta">
+                            <span class="article-date">December 8, 2024</span>
+                            <span class="read-time">3 min read</span>
+                        </div>
+                        <h3>Web Development Trends to Watch in 2025</h3>
+                        <p>Discover the latest trends and technologies shaping the future of web development.</p>
+                        <div class="article-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span class="author-name">Sarah Johnson</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tips & Tricks -->
+                <article class="blog-card" data-category="tips">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="article-badge">Tips</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="article-meta">
+                            <span class="article-date">December 5, 2024</span>
+                            <span class="read-time">4 min read</span>
+                        </div>
+                        <h3>10 VS Code Extensions Every Web Developer Needs</h3>
+                        <p>Boost your productivity with these essential VS Code extensions for web development.</p>
+                        <div class="article-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span class="author-name">Mike Chen</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="tips">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="article-badge">Tips</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="article-meta">
+                            <span class="article-date">December 3, 2024</span>
+                            <span class="read-time">6 min read</span>
+                        </div>
+                        <h3>Mobile-First Design: Best Practices for 2024</h3>
+                        <p>Learn how to create responsive designs that work perfectly on all devices.</p>
+                        <div class="article-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span class="author-name">Emily Rodriguez</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Career -->
+                <article class="blog-card" data-category="career">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="article-badge">Career</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="article-meta">
+                            <span class="article-date">December 1, 2024</span>
+                            <span class="read-time">7 min read</span>
+                        </div>
+                        <h3>How to Build a Strong Web Developer Portfolio</h3>
+                        <p>Essential tips for creating a portfolio that stands out to potential employers.</p>
+                        <div class="article-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span class="author-name">Sarah Johnson</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="career">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div class="article-badge">Career</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="article-meta">
+                            <span class="article-date">November 28, 2024</span>
+                            <span class="read-time">5 min read</span>
+                        </div>
+                        <h3>Networking for Web Developers: Building Professional Relationships</h3>
+                        <p>Learn how to network effectively in the web development community and advance your career.</p>
+                        <div class="article-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span class="author-name">Mike Chen</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="tutorial">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <div class="article-badge">Tutorial</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="article-meta">
+                            <span class="article-date">November 25, 2024</span>
+                            <span class="read-time">10 min read</span>
+                        </div>
+                        <h3>Building RESTful APIs with Node.js and Express</h3>
+                        <p>Complete guide to creating robust APIs using Node.js, Express, and MongoDB.</p>
+                        <div class="article-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <span class="author-name">Emily Rodriguez</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter-signup">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Never Miss a Post</h2>
+                <p>Subscribe to our blog and get the latest web development articles delivered to your inbox.</p>
+                <form class="newsletter-form-large">
+                    <input type="email" placeholder="Enter your email address">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WebDev Academy</h3>
+                    <p>Empowering the next generation of web developers with practical skills and real-world experience.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for the latest web development tips and course updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WebDev Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

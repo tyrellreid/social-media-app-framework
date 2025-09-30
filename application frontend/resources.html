@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - WebDev Academy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>WebDev Academy</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="courses.html" class="nav-link">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href="resources.html" class="nav-link active">Resources</a>
+                </li>
+                <li class="nav-item">
+                    <a href="blog.html" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Learning Resources</h1>
+            <p>Free tools, guides, and materials to accelerate your web development journey</p>
+        </div>
+    </section>
+
+    <!-- Resource Categories -->
+    <section class="course-categories">
+        <div class="container">
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="all">All Resources</button>
+                <button class="tab-btn" data-category="tools">Tools</button>
+                <button class="tab-btn" data-category="guides">Guides</button>
+                <button class="tab-btn" data-category="templates">Templates</button>
+                <button class="tab-btn" data-category="cheatsheets">Cheatsheets</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Grid -->
+    <section class="resources">
+        <div class="container">
+            <div class="resources-grid">
+                <!-- Tools -->
+                <div class="resource-card" data-category="tools">
+                    <div class="resource-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Code Editor Setup Guide</h3>
+                    <p>Complete guide to setting up VS Code with essential extensions for web development.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Guide</span>
+                        <span class="resource-difficulty">Beginner</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <div class="resource-card" data-category="tools">
+                    <div class="resource-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git & GitHub Workflow</h3>
+                    <p>Learn version control best practices and collaborative development workflows.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Guide</span>
+                        <span class="resource-difficulty">Intermediate</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <div class="resource-card" data-category="tools">
+                    <div class="resource-icon">
+                        <i class="fas fa-terminal"></i>
+                    </div>
+                    <h3>Command Line Cheatsheet</h3>
+                    <p>Essential terminal commands for web developers on Windows, Mac, and Linux.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Cheatsheet</span>
+                        <span class="resource-difficulty">Beginner</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <!-- Guides -->
+                <div class="resource-card" data-category="guides">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>HTML5 Reference Guide</h3>
+                    <p>Comprehensive reference for HTML5 elements, attributes, and semantic markup.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Reference</span>
+                        <span class="resource-difficulty">All Levels</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <div class="resource-card" data-category="guides">
+                    <div class="resource-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS Flexbox & Grid Guide</h3>
+                    <p>Master modern CSS layout techniques with practical examples and exercises.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Guide</span>
+                        <span class="resource-difficulty">Intermediate</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <div class="resource-card" data-category="guides">
+                    <div class="resource-icon">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h3>JavaScript ES6+ Features</h3>
+                    <p>Complete guide to modern JavaScript features including arrow functions, destructuring, and modules.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Guide</span>
+                        <span class="resource-difficulty">Intermediate</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <!-- Templates -->
+                <div class="resource-card" data-category="templates">
+                    <div class="resource-icon">
+                        <i class="fas fa-file-code"></i>
+                    </div>
+                    <h3>Responsive Website Template</h3>
+                    <p>Clean, modern HTML/CSS template with mobile-first responsive design.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Template</span>
+                        <span class="resource-difficulty">Beginner</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <div class="resource-card" data-category="templates">
+                    <div class="resource-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>React Component Library</h3>
+                    <p>Reusable React components for common UI patterns and interactions.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Template</span>
+                        <span class="resource-difficulty">Advanced</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <div class="resource-card" data-category="templates">
+                    <div class="resource-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Node.js API Template</h3>
+                    <p>Starter template for building RESTful APIs with Node.js and Express.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Template</span>
+                        <span class="resource-difficulty">Intermediate</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <!-- Cheatsheets -->
+                <div class="resource-card" data-category="cheatsheets">
+                    <div class="resource-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>CSS Selectors Cheatsheet</h3>
+                    <p>Quick reference for CSS selectors, pseudo-classes, and pseudo-elements.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Cheatsheet</span>
+                        <span class="resource-difficulty">All Levels</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <div class="resource-card" data-category="cheatsheets">
+                    <div class="resource-icon">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h3>JavaScript Array Methods</h3>
+                    <p>Complete reference for JavaScript array methods with examples and use cases.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Cheatsheet</span>
+                        <span class="resource-difficulty">All Levels</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+
+                <div class="resource-card" data-category="cheatsheets">
+                    <div class="resource-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git Commands Cheatsheet</h3>
+                    <p>Essential Git commands for version control and collaboration.</p>
+                    <div class="resource-meta">
+                        <span class="resource-type">Cheatsheet</span>
+                        <span class="resource-difficulty">All Levels</span>
+                    </div>
+                    <a href="#" class="btn btn-outline">Download</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Path -->
+    <section class="learning-resources">
+        <div class="container">
+            <h2 class="section-title">Additional Learning Resources</h2>
+            <div class="learning-grid">
+                <div class="learning-card">
+                    <div class="learning-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Tutorials</h3>
+                    <p>Step-by-step video tutorials covering all major web development topics.</p>
+                    <ul>
+                        <li>HTML & CSS Basics</li>
+                        <li>JavaScript Fundamentals</li>
+                        <li>React Development</li>
+                        <li>Node.js Backend</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Watch Now</a>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-icon">
+                        <i class="fas fa-code-branch"></i>
+                    </div>
+                    <h3>Practice Projects</h3>
+                    <p>Hands-on projects to reinforce your learning and build your portfolio.</p>
+                    <ul>
+                        <li>Personal Portfolio Website</li>
+                        <li>E-commerce Landing Page</li>
+                        <li>Task Management App</li>
+                        <li>Weather Dashboard</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Start Project</a>
+                </div>
+
+                <div class="learning-card">
+                    <div class="learning-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Forum</h3>
+                    <p>Connect with fellow learners and get help from experienced developers.</p>
+                    <ul>
+                        <li>Ask Questions</li>
+                        <li>Share Projects</li>
+                        <li>Get Code Reviews</li>
+                        <li>Find Study Partners</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Join Community</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter-signup">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Get the latest resources, tutorials, and web development tips delivered to your inbox.</p>
+                <form class="newsletter-form-large">
+                    <input type="email" placeholder="Enter your email address">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WebDev Academy</h3>
+                    <p>Empowering the next generation of web developers with practical skills and real-world experience.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for the latest web development tips and course updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WebDev Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
